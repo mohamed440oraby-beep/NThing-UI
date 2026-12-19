@@ -6,3 +6,6 @@ coverage/
 !.env.example
 *.db
 .cache/
+!.gitignore
+!package.json
+!package-lock.json

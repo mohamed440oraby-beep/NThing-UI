@@ -1,0 +1,1 @@
+{"name":"redline-meridian","private":true,"type":"module","scripts":{"build":"node build.js","start":"node server.js","test":"node --test","check":"biome format src test build.js server.js && biome lint src test build.js server.js"},"dependencies":{"@fontsource/barlow-condensed":"5.3.1","three":"0.187.0"},"devDependencies":{"@biomejs/biome":"2.6.11","esbuild":"0.28.2"}}
